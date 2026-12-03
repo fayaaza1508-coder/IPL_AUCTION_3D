@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="pbksBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FF3844"/>
+      <stop offset="65%" stop-color="#ED1B24"/>
+      <stop offset="100%" stop-color="#8A0A10"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#pbksBg)" stroke="#D1AB3E" stroke-width="6"/>
+  <path d="M64 22 L86 34 L82 64 C78 76, 64 84, 64 84 C64 84, 50 76, 46 64 L42 34 Z" fill="#D1AB3E" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M64 30 L78 39 L75 60 C72 68, 64 74, 64 74 C64 74, 56 68, 53 60 L50 39 Z" fill="#ED1B24"/>
+  <rect x="20" y="88" width="88" height="22" rx="6" fill="#D1AB3E" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="64" y="104" font-family="sans-serif" font-weight="900" font-size="15" fill="#8A0A10" text-anchor="middle" letter-spacing="2">PBKS</text>
+</svg>

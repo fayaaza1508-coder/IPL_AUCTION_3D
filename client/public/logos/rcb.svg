@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="rcbBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FF2E38"/>
+      <stop offset="70%" stop-color="#C81018"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#rcbBg)" stroke="#D4AF37" stroke-width="6"/>
+  <!-- Royal Gold Crown & Lion -->
+  <polygon points="48,22 56,29 64,18 72,29 80,22 76,34 52,34" fill="#F5D77F"/>
+  <path d="M56 36 C68 34, 78 42, 74 52 C80 54, 82 64, 74 70 C78 76, 72 84, 62 82 C54 84, 46 78, 50 70 C44 66, 46 54, 52 52 C48 44, 50 38, 56 36 Z" fill="#F5D77F" stroke="#111111" stroke-width="2"/>
+  <rect x="24" y="88" width="80" height="22" rx="6" fill="#111111" stroke="#D4AF37" stroke-width="2"/>
+  <text x="64" y="104" font-family="sans-serif" font-weight="900" font-size="16" fill="#F5D77F" text-anchor="middle" letter-spacing="2">RCB</text>
+</svg>

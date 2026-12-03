@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="kkrBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#6A3FA8"/>
+      <stop offset="65%" stop-color="#3A225D"/>
+      <stop offset="100%" stop-color="#1D0F33"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#kkrBg)" stroke="#ECC542" stroke-width="6"/>
+  <!-- Knight Helmet Shield -->
+  <path d="M64 20 L82 32 L80 62 C78 74, 64 84, 64 84 C64 84, 50 74, 48 62 L46 32 Z" fill="#ECC542" stroke="#1D0F33" stroke-width="2"/>
+  <path d="M52 44 H76 V52 H67 V72 H61 V52 H52 Z" fill="#1D0F33"/>
+  <rect x="24" y="88" width="80" height="22" rx="6" fill="#ECC542" stroke="#1D0F33" stroke-width="2"/>
+  <text x="64" y="104" font-family="sans-serif" font-weight="900" font-size="16" fill="#1D0F33" text-anchor="middle" letter-spacing="2">KKR</text>
+</svg>
